@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e1e;
+  color: rgb(220, 28, 28);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #181314;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+nav ul li a {
+  color: rgb(194, 28, 28);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.team-logo {
+  width: 150px;
+  display: block;
+  margin: 20px auto;
+}
+
+main {
+  padding: 20px;
+}
+
+.player-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.player-card {
+  background: #272424;
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.player-card img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px; 
+  background:#cf2929
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #640e0e;
+  text-align: center;
+  background: #c15a5a;
+}
+
+.poll {
+  margin-top: 30px;
+}
+
+footer {
+  background: #cf2929;
+  color: #131212;
+  text-align: center;
+  padding: 1px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}

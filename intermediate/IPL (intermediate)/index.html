@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RCB Fan Hub</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <h1>Royal Challengers Bengaluru</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="players.html">Players</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="stats.html">Statistics</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <img src="https://dpemoji.com/wp-content/uploads/2023/11/Rcb-Logo4.jpg" alt="RCB Logo" class="team-logo">
+      <h2>Welcome to the Official RCB Fan Hub</h2>
+      <p>Get the latest updates, player profiles, match stats, and more. Join the RCB Army!</p>
+    </section>
+
+    <section class="poll">
+      <h3>🔥 Fan Poll</h3>
+      <p>Who is your favorite RCB player?</p>
+      <form id="pollForm">
+        <input type="radio" name="player" value="Virat Kohli" /> Virat Kohli<br/>
+        <input type="radio" name="player" value="Faf du Plessis" /> Faf du Plessis<br/>
+        <input type="radio" name="player" value="Glenn Maxwell" /> Glenn Maxwell<br/>
+        <input type="radio" name="player" value="Mohammed Siraj" /> Mohammed Siraj<br/>
+        <button type="submit">Vote</button>
+      </form>
+      <p id="pollResult"></p>
+    </section>
+
+    <section class="social">
+      <h3>Connect with RCB</h3>
+      <a href="https://twitter.com/RCBTweets" target="_blank">Twitter</a> |
+      <a href="https://www.instagram.com/royalchallengersbangalore/" target="_blank">Instagram</a> |
+      <a href="https://www.royalchallengers.com/" target="_blank">Official Website</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 RCB Fan Hub.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
